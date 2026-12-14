@@ -1,6 +1,6 @@
 # This Dockerfile uses uv to build a Python application and then copies it into a final image without uv and build dependencies.
 # Use uv python builder image to build the application. The builder image contains uv and all the necessary build dependencies.
-FROM ghcr.io/astral-sh/uv:python3.14-trixie-slim AS builder
+FROM ghcr.io/astral-sh/uv:python3.15-trixie-slim AS builder
 
 # Enable bytecode compilation
 ENV UV_COMPILE_BYTECODE=1
